@@ -1,0 +1,275 @@
+{
+  "version": "1.1.0",
+  "markers": [
+    {
+      "id": "SW001",
+      "name": "openpyxl",
+      "patterns": [
+        "openpyxl"
+      ]
+    },
+    {
+      "id": "SW002",
+      "name": "XlsxWriter",
+      "patterns": [
+        "xlsxwriter"
+      ]
+    },
+    {
+      "id": "SW003",
+      "name": "python-docx",
+      "patterns": [
+        "python-docx"
+      ]
+    },
+    {
+      "id": "SW004",
+      "name": "python-pptx",
+      "patterns": [
+        "python-pptx"
+      ]
+    },
+    {
+      "id": "SW005",
+      "name": "pypdf",
+      "patterns": [
+        "pypdf",
+        "pypdf2"
+      ]
+    },
+    {
+      "id": "SW006",
+      "name": "ReportLab",
+      "patterns": [
+        "reportlab"
+      ]
+    },
+    {
+      "id": "SW007",
+      "name": "LibreOffice",
+      "patterns": [
+        "libreoffice"
+      ]
+    },
+    {
+      "id": "SW008",
+      "name": "Apache POI",
+      "patterns": [
+        "apache poi"
+      ]
+    },
+    {
+      "id": "SW009",
+      "name": "Aspose",
+      "patterns": [
+        "aspose"
+      ]
+    },
+    {
+      "id": "SW010",
+      "name": "Pillow",
+      "patterns": [
+        "pillow"
+      ]
+    },
+    {
+      "id": "SW011",
+      "name": "PyMuPDF",
+      "patterns": [
+        "pymupdf",
+        "mupdf"
+      ]
+    },
+    {
+      "id": "SW012",
+      "name": "iText",
+      "patterns": [
+        "itext"
+      ]
+    },
+    {
+      "id": "SW013",
+      "name": "FPDF",
+      "patterns": [
+        "fpdf"
+      ]
+    },
+    {
+      "id": "SW014",
+      "name": "Google Docs",
+      "patterns": [
+        "google docs",
+        "google sheets",
+        "google slides"
+      ]
+    },
+    {
+      "id": "SW015",
+      "name": "Python",
+      "patterns": [
+        "python"
+      ]
+    },
+    {
+      "id": "SW016",
+      "name": "Ghostscript",
+      "patterns": [
+        "ghostscript"
+      ]
+    },
+    {
+      "id": "SW017",
+      "name": "ImageMagick",
+      "patterns": [
+        "imagemagick"
+      ]
+    },
+    {
+      "id": "SW018",
+      "name": "ExifTool",
+      "patterns": [
+        "exiftool"
+      ]
+    },
+    {
+      "id": "SW100",
+      "name": "Apache OpenOffice",
+      "patterns": [
+        "apache openoffice"
+      ]
+    },
+    {
+      "id": "SW101",
+      "name": "ONLYOFFICE",
+      "patterns": [
+        "onlyoffice"
+      ]
+    },
+    {
+      "id": "SW102",
+      "name": "WPS Office",
+      "patterns": [
+        "wps office"
+      ]
+    },
+    {
+      "id": "SW103",
+      "name": "Apple Pages",
+      "patterns": [
+        "apple pages"
+      ]
+    },
+    {
+      "id": "SW104",
+      "name": "Apple Numbers",
+      "patterns": [
+        "apple numbers"
+      ]
+    },
+    {
+      "id": "SW105",
+      "name": "Apple Keynote",
+      "patterns": [
+        "apple keynote"
+      ]
+    },
+    {
+      "id": "SW106",
+      "name": "Pandoc",
+      "patterns": [
+        "pandoc"
+      ]
+    },
+    {
+      "id": "SW107",
+      "name": "Quarto",
+      "patterns": [
+        "quarto"
+      ]
+    },
+    {
+      "id": "SW108",
+      "name": "Microsoft Word",
+      "patterns": [
+        "microsoft word"
+      ]
+    },
+    {
+      "id": "SW109",
+      "name": "Microsoft Excel",
+      "patterns": [
+        "microsoft excel"
+      ]
+    },
+    {
+      "id": "SW110",
+      "name": "Microsoft PowerPoint",
+      "patterns": [
+        "microsoft powerpoint"
+      ]
+    },
+    {
+      "id": "SW111",
+      "name": "Adobe Acrobat",
+      "patterns": [
+        "adobe acrobat"
+      ]
+    },
+    {
+      "id": "SW112",
+      "name": "Adobe InDesign",
+      "patterns": [
+        "adobe indesign"
+      ]
+    },
+    {
+      "id": "SW113",
+      "name": "Canva",
+      "patterns": [
+        "canva"
+      ]
+    },
+    {
+      "id": "SW114",
+      "name": "Figma",
+      "patterns": [
+        "figma"
+      ]
+    },
+    {
+      "id": "SW115",
+      "name": "PDF24",
+      "patterns": [
+        "pdf24"
+      ]
+    },
+    {
+      "id": "SW116",
+      "name": "wkhtmltopdf",
+      "patterns": [
+        "wkhtmltopdf"
+      ]
+    },
+    {
+      "id": "SW117",
+      "name": "WeasyPrint",
+      "patterns": [
+        "weasyprint"
+      ]
+    },
+    {
+      "id": "SW118",
+      "name": "LibreOffice Writer",
+      "patterns": [
+        "libreoffice writer"
+      ]
+    },
+    {
+      "id": "SW119",
+      "name": "LibreOffice Calc",
+      "patterns": [
+        "libreoffice calc"
+      ]
+    }
+  ]
+}

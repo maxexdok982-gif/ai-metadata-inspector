@@ -1,0 +1,255 @@
+{
+  "version": "1.1.0",
+  "markers": [
+    {
+      "id": "AI001",
+      "name": "ChatGPT",
+      "patterns": [
+        "chatgpt",
+        "chat gpt"
+      ]
+    },
+    {
+      "id": "AI002",
+      "name": "OpenAI",
+      "patterns": [
+        "openai",
+        "open ai"
+      ]
+    },
+    {
+      "id": "AI003",
+      "name": "Claude",
+      "patterns": [
+        "claude ai",
+        "claude.ai",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "AI004",
+      "name": "Google Gemini",
+      "patterns": [
+        "google gemini",
+        "gemini ai"
+      ]
+    },
+    {
+      "id": "AI005",
+      "name": "Microsoft Copilot",
+      "patterns": [
+        "microsoft copilot",
+        "github copilot"
+      ]
+    },
+    {
+      "id": "AI006",
+      "name": "DALL-E",
+      "patterns": [
+        "dall-e",
+        "dall·e",
+        "dalle"
+      ]
+    },
+    {
+      "id": "AI007",
+      "name": "Midjourney",
+      "patterns": [
+        "midjourney"
+      ]
+    },
+    {
+      "id": "AI008",
+      "name": "Stable Diffusion",
+      "patterns": [
+        "stable diffusion",
+        "stablediffusion"
+      ]
+    },
+    {
+      "id": "AI009",
+      "name": "ComfyUI",
+      "patterns": [
+        "comfyui"
+      ]
+    },
+    {
+      "id": "AI010",
+      "name": "AUTOMATIC1111",
+      "patterns": [
+        "automatic1111",
+        "stable-diffusion-webui"
+      ]
+    },
+    {
+      "id": "AI011",
+      "name": "Adobe Firefly",
+      "patterns": [
+        "adobe firefly"
+      ]
+    },
+    {
+      "id": "AI012",
+      "name": "Leonardo AI",
+      "patterns": [
+        "leonardo.ai",
+        "leonardo ai"
+      ]
+    },
+    {
+      "id": "AI013",
+      "name": "DeepSeek",
+      "patterns": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "AI014",
+      "name": "Google Imagen",
+      "patterns": [
+        "google imagen"
+      ]
+    },
+    {
+      "id": "AI015",
+      "name": "AI-generated media",
+      "patterns": [
+        "trainedalgorithmicmedia",
+        "compositesynthetic"
+      ]
+    },
+    {
+      "id": "AI100",
+      "name": "Gemini",
+      "patterns": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "AI101",
+      "name": "Copilot",
+      "patterns": [
+        "copilot"
+      ]
+    },
+    {
+      "id": "AI102",
+      "name": "Microsoft Designer",
+      "patterns": [
+        "microsoft designer"
+      ]
+    },
+    {
+      "id": "AI103",
+      "name": "Ideogram",
+      "patterns": [
+        "ideogram"
+      ]
+    },
+    {
+      "id": "AI104",
+      "name": "FLUX.1",
+      "patterns": [
+        "flux.1"
+      ]
+    },
+    {
+      "id": "AI105",
+      "name": "Adobe Generative Fill",
+      "patterns": [
+        "adobe generative fill"
+      ]
+    },
+    {
+      "id": "AI106",
+      "name": "Google ImageFX",
+      "patterns": [
+        "google imagefx"
+      ]
+    },
+    {
+      "id": "AI107",
+      "name": "NovelAI",
+      "patterns": [
+        "novelai"
+      ]
+    },
+    {
+      "id": "AI108",
+      "name": "InvokeAI",
+      "patterns": [
+        "invokeai"
+      ]
+    },
+    {
+      "id": "AI109",
+      "name": "Fooocus",
+      "patterns": [
+        "fooocus"
+      ]
+    },
+    {
+      "id": "AI110",
+      "name": "DreamStudio",
+      "patterns": [
+        "dreamstudio"
+      ]
+    },
+    {
+      "id": "AI111",
+      "name": "DALL-E 3",
+      "patterns": [
+        "dall-e 3"
+      ]
+    },
+    {
+      "id": "AI112",
+      "name": "GPT Image",
+      "patterns": [
+        "gpt image"
+      ]
+    },
+    {
+      "id": "AI113",
+      "name": "Google Veo",
+      "patterns": [
+        "google veo"
+      ]
+    },
+    {
+      "id": "AI114",
+      "name": "OpenAI Sora",
+      "patterns": [
+        "openai sora"
+      ]
+    },
+    {
+      "id": "AI115",
+      "name": "Kling AI",
+      "patterns": [
+        "kling ai"
+      ]
+    },
+    {
+      "id": "AI116",
+      "name": "Pika Labs",
+      "patterns": [
+        "pika labs"
+      ]
+    },
+    {
+      "id": "AI117",
+      "name": "Runway Gen-3",
+      "patterns": [
+        "runway gen-3"
+      ]
+    },
+    {
+      "id": "AI118",
+      "name": "Runway Gen-4",
+      "patterns": [
+        "runway gen-4"
+      ]
+    }
+  ]
+}

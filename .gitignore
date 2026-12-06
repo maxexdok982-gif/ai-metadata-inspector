@@ -1,0 +1,65 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and linting
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.exe
+*.pkg
+*.pyz
+*.toc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private documents and reports
+test_samples/
+/reports/
+private/
+local_data/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.log
+*.orig
+~$*

@@ -1,0 +1,41 @@
+
+{
+    "version": "1.0.0",
+    "markers": [
+        {
+            "id": "PR001",
+            "name": "C2PA Claim",
+            "patterns": ["c2pa.claim"]
+        },
+        {
+            "id": "PR002",
+            "name": "C2PA Manifest",
+            "patterns": ["c2pa.manifest"]
+        },
+        {
+            "id": "PR003",
+            "name": "Content Credentials",
+            "patterns": ["content credentials"]
+        },
+        {
+            "id": "PR004",
+            "name": "Algorithmic Media",
+            "patterns": ["trainedAlgorithmicMedia"]
+        },
+        {
+            "id": "PR005",
+            "name": "Synthetic Composite",
+            "patterns": ["compositeSynthetic"]
+        },
+        {
+            "id": "PR006",
+            "name": "C2PA Actions",
+            "patterns": ["c2pa.actions"]
+        },
+        {
+            "id": "PR007",
+            "name": "Digital Source Type",
+            "patterns": ["digitalSourceType"]
+        }
+    ]
+}
